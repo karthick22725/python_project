@@ -2,6 +2,7 @@ studentdata.db
 student.db
 student.txt
 student_db.py
+student_management.py
 student_management1.py
 student_management2.py
 sample.py
