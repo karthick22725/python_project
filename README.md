@@ -4,14 +4,12 @@ A menu-based Student Management System built with Python and SQLite.
 
 ## Features
 
-- Add student records
+- Add student records with input validation (non-empty name and department, age 15–30, 10-digit phone, and basic email check)
 - View all student records
 - Search students by name
-- Update student information
+- Update student information with live record preview
 - Delete student records
-- Handle duplicate student names using unique IDs
-- Basic email validation
-- Basic phone number validation
+- Resolve duplicate student names using unique IDs
 
 ## Technologies
 
@@ -21,7 +19,7 @@ A menu-based Student Management System built with Python and SQLite.
 
 ## Database
 
-The application automatically creates a SQLite database named `studentdata.db` when the program runs.
+The application automatically creates a SQLite database named `studentinfo.db` and a `studentinfo` table when run.
 
 ## How to Run
 
@@ -31,4 +29,4 @@ The application automatically creates a SQLite database named `studentdata.db` w
 4. Run:
 
 ```bash
-python student_management.py
+python student_managementt.py
